@@ -1,0 +1,39 @@
+# Environment variables
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (generated at runtime)
+faiss_index/
+query_cache/
+*.json
+!requirements.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
